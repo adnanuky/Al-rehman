@@ -1,0 +1,5 @@
+{
+  "name": "OT Management System",
+  "description": "A comprehensive Operation Theatre (OT) Management System for Al-Rehman Surgical Services Center. This application helps manage patients, doctors, rooms, operations, staff, billing, and reports in a streamlined, modern interface.",
+  "requestFramePermissions": []
+}
